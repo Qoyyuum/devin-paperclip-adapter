@@ -1,5 +1,7 @@
 # devin-cli-adapter
 
+[![CI](https://github.com/Qoyyuum/devin-paperclip-adapter/actions/workflows/ci.yml/badge.svg)](https://github.com/Qoyyuum/devin-paperclip-adapter/actions/workflows/ci.yml)
+
 A [Paperclip](https://paperclip.ing) **external adapter** that runs the
 [Devin CLI](https://docs.devin.ai) as a local process, so a Paperclip company
 can hire Devin as an agent. It is designed around the free SWE-2 models
